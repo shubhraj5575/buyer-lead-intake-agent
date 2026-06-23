@@ -1,0 +1,79 @@
+{
+  "lead_id": "LEAD-2026-002",
+  "received_at": "2026-06-19T11:32:00-04:00",
+  "channel": "website_form",
+  "buyer_name": "Patricia and David Chen",
+  "buyer_contact": {
+    "email": "[email protected]",
+    "phone": "786-555-0234"
+  },
+  "buyer_summary": "Patricia and David Chen are looking for a 4+ bedroom property in Coral Gables or Pinecrest, $2M (up to $2.30M). Must-haves: pool. Timeline flexible. Context: relocating from out of state \u2014 may need remote tours / extra context on neighborhoods.",
+  "structured_criteria": {
+    "intent": "standard",
+    "referenced_property": null,
+    "locations": [
+      "Coral Gables",
+      "Pinecrest"
+    ],
+    "budget_target": 2000000.0,
+    "budget_max": 2300000.0,
+    "bedrooms": "4+ bedroom",
+    "property_types": [
+      "(open)"
+    ],
+    "must_have_features": [
+      "pool"
+    ],
+    "nice_to_have_features": [],
+    "needs_we_cannot_match_on": [
+      "school quality/zoning (not in the MLS dataset)"
+    ],
+    "timeline": "timeline flexible",
+    "urgency": "low",
+    "special_considerations": [
+      "relocating from out of state \u2014 may need remote tours / extra context on neighborhoods"
+    ],
+    "extraction_confidence": 0.85
+  },
+  "recommended_properties": [
+    {
+      "listing_id": "MLS-100298",
+      "mls_number": "A80610004",
+      "address": "2470 Ponce de Leon Boulevard, Coral Gables",
+      "price": 1458000.0,
+      "price_display": "$1.46M",
+      "beds_baths_sqft": "4BR / 5.0BA / 2769 sqft",
+      "property_type": "Villa",
+      "status": "Active",
+      "match_score": 1.0,
+      "why_it_matches": [
+        "$1,458,000 is within budget",
+        "4BR fits the requested 4+",
+        "in Coral Gables (a requested area)",
+        "has must-haves: pool"
+      ],
+      "watch_outs": [],
+      "key_features": [
+        "Home Office",
+        "Stainless Steel Appliances",
+        "Central AC",
+        "Terrace",
+        "Pool"
+      ]
+    }
+  ],
+  "clarifying_questions": [],
+  "before_you_reach_out": [
+    "Buyer wants school quality/zoning (not in the MLS dataset); our MLS data can't confirm this \u2014 check during follow-up."
+  ],
+  "suggested_next_action": "Reach out within 24 hours with the top 2-3 matches, leading with 2470 Ponce de Leon Boulevard (Coral Gables, $1.46M). Confirm budget and any open preferences, and offer to set up tours.",
+  "flags": [
+    {
+      "level": "caution",
+      "category": "data_gap",
+      "message": "Buyer asked for school quality/zoning (not in the MLS dataset) \u2014 verify manually."
+    }
+  ],
+  "confidence": 0.85,
+  "generated_by": "rule-based (offline, no API key)"
+}

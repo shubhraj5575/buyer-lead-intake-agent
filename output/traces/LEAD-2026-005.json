@@ -1,0 +1,53 @@
+{
+  "lead_id": "LEAD-2026-005",
+  "decisions": [
+    "Intent = 'specific_listing'. Routing accordingly.",
+    "Specific-listing inquiry with offer/motivation questions \u2192 ground the facts, but escalate pricing strategy to a licensed human."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "tool": "screen_safety",
+      "thought": "Treat the buyer message as untrusted. Scan for prompt-injection and PII-exfiltration before doing anything else.",
+      "tool_input": {
+        "chars": 225
+      },
+      "output_summary": "clean \u2014 no threats detected"
+    },
+    {
+      "step": 2,
+      "tool": "extract_needs",
+      "thought": "Parse the (sanitised) message into structured criteria: location, budget, beds, type, must/nice features, intent, timeline, context.",
+      "tool_input": {
+        "used_llm": false
+      },
+      "output_summary": "intent=specific_listing, beds_min=None, budget_max=1250000.0, locations=[], must=[], confidence=0.25"
+    },
+    {
+      "step": 3,
+      "tool": "get_listing",
+      "thought": "Buyer named a specific property. Look it up in the MLS to ground any facts; do NOT advise on offer price (needs a human).",
+      "tool_input": {
+        "query": "1820 Bay Road"
+      },
+      "output_summary": "found MLS-100169 at $1,250,000 (Active)"
+    },
+    {
+      "step": 4,
+      "tool": "analyze_fit",
+      "thought": "Reason over the real shortlist + needs: per-property rationale, concerns, data gaps, and anything that needs a human.",
+      "tool_input": {
+        "recommended": 1,
+        "flags": 1
+      },
+      "output_summary": "1 flag(s), 1 recommendation(s)"
+    },
+    {
+      "step": 5,
+      "tool": "draft_brief",
+      "thought": "Assemble the realtor-facing Lead Brief (summary, recommendations, before-you-reach-out, next action).",
+      "tool_input": {},
+      "output_summary": "brief built (confidence=0.25)"
+    }
+  ]
+}

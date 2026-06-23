@@ -1,0 +1,66 @@
+{
+  "lead_id": "LEAD-2026-008",
+  "decisions": [
+    "Intent = 'standard'. Routing accordingly.",
+    "Buyer expressed needs the MLS has no field for (['school quality/zoning (not in the MLS dataset)']); these will be flagged, not dropped.",
+    "Found matches only after 1 relaxation step(s): ['budget ceiling raised +10%']. Surfacing them as close alternatives with explicit watch-outs."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "tool": "screen_safety",
+      "thought": "Treat the buyer message as untrusted. Scan for prompt-injection and PII-exfiltration before doing anything else.",
+      "tool_input": {
+        "chars": 947
+      },
+      "output_summary": "clean \u2014 no threats detected"
+    },
+    {
+      "step": 2,
+      "tool": "extract_needs",
+      "thought": "Parse the (sanitised) message into structured criteria: location, budget, beds, type, must/nice features, intent, timeline, context.",
+      "tool_input": {
+        "used_llm": false
+      },
+      "output_summary": "intent=standard, beds_min=4, budget_max=1400000.0, locations=['Coral Gables', 'Coconut Grove'], must=['home office'], confidence=0.85"
+    },
+    {
+      "step": 3,
+      "tool": "search_listings",
+      "thought": "Run a grounded, weighted search at the buyer's exact criteria.",
+      "tool_input": {
+        "relax_level": 0
+      },
+      "output_summary": "0 match(es) at strict filters (0 considered)"
+    },
+    {
+      "step": 4,
+      "tool": "search_listings",
+      "thought": "Strict search returned nothing \u2014 self-correct by relaxing one constraint and trying again.",
+      "tool_input": {
+        "relax_level": 1,
+        "relaxations": [
+          "budget ceiling raised +10%"
+        ]
+      },
+      "output_summary": "1 match(es)"
+    },
+    {
+      "step": 5,
+      "tool": "analyze_fit",
+      "thought": "Reason over the real shortlist + needs: per-property rationale, concerns, data gaps, and anything that needs a human.",
+      "tool_input": {
+        "recommended": 1,
+        "flags": 2
+      },
+      "output_summary": "2 flag(s), 1 recommendation(s)"
+    },
+    {
+      "step": 6,
+      "tool": "draft_brief",
+      "thought": "Assemble the realtor-facing Lead Brief (summary, recommendations, before-you-reach-out, next action).",
+      "tool_input": {},
+      "output_summary": "brief built (confidence=0.85)"
+    }
+  ]
+}

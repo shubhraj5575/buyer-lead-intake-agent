@@ -1,0 +1,128 @@
+{
+  "lead_id": "LEAD-2026-010",
+  "received_at": "2026-06-20T13:22:00-04:00",
+  "channel": "website_form",
+  "buyer_name": "Karen O'Brien",
+  "buyer_contact": {
+    "email": "[email protected]",
+    "phone": "212-555-0944"
+  },
+  "buyer_summary": "Karen O'Brien is looking for a 5+ bedroom property in Bal Harbour or Key Biscayne, around $8M. Must-haves: boat dock. Nice-to-haves: waterfront. Wants to close before year-end. Context: relocating from out of state \u2014 may need remote tours / extra context on neighborhoods.",
+  "structured_criteria": {
+    "intent": "standard",
+    "referenced_property": null,
+    "locations": [
+      "Bal Harbour",
+      "Key Biscayne"
+    ],
+    "budget_target": 8000000.0,
+    "budget_max": 8000000.0,
+    "bedrooms": "5+ bedroom",
+    "property_types": [
+      "(open)"
+    ],
+    "must_have_features": [
+      "boat dock"
+    ],
+    "nice_to_have_features": [
+      "waterfront"
+    ],
+    "needs_we_cannot_match_on": [],
+    "timeline": "wants to close before year-end",
+    "urgency": "medium",
+    "special_considerations": [
+      "relocating from out of state \u2014 may need remote tours / extra context on neighborhoods"
+    ],
+    "extraction_confidence": 0.85
+  },
+  "recommended_properties": [
+    {
+      "listing_id": "MLS-100007",
+      "mls_number": "A10022778",
+      "address": "6707 NW 41st Street, Bal Harbour",
+      "price": 6625000.0,
+      "price_display": "$6.62M",
+      "beds_baths_sqft": "5BR / 3.5BA / 3900 sqft",
+      "property_type": "Single Family",
+      "status": "Active",
+      "match_score": 1.0,
+      "why_it_matches": [
+        "$6,625,000 is within budget",
+        "5BR fits the requested 5+",
+        "in Bal Harbour (a requested area)",
+        "has must-haves: boat dock",
+        "bonus: waterfront"
+      ],
+      "watch_outs": [],
+      "key_features": [
+        "Smart Home",
+        "Solar Panels",
+        "Boat Dock"
+      ]
+    },
+    {
+      "listing_id": "MLS-100170",
+      "mls_number": "A91883846",
+      "address": "9231 West Avenue, Bal Harbour",
+      "price": 6707000.0,
+      "price_display": "$6.71M",
+      "beds_baths_sqft": "5BR / 2.0BA / 3458 sqft",
+      "property_type": "Single Family",
+      "status": "Active",
+      "match_score": 1.0,
+      "why_it_matches": [
+        "$6,707,000 is within budget",
+        "5BR fits the requested 5+",
+        "in Bal Harbour (a requested area)",
+        "has must-haves: boat dock",
+        "bonus: waterfront"
+      ],
+      "watch_outs": [],
+      "key_features": [
+        "Central AC",
+        "Concierge",
+        "Gated Community",
+        "Boat Dock",
+        "Gym"
+      ]
+    },
+    {
+      "listing_id": "MLS-100158",
+      "mls_number": "A63098035",
+      "address": "6733 Washington Avenue, Key Biscayne",
+      "price": 5818000.0,
+      "price_display": "$5.82M",
+      "beds_baths_sqft": "5BR / 4.5BA / 3528 sqft",
+      "property_type": "Villa",
+      "status": "Active Under Contract",
+      "match_score": 0.99,
+      "why_it_matches": [
+        "$5,818,000 is within budget",
+        "5BR fits the requested 5+",
+        "in Key Biscayne (a requested area)",
+        "has must-haves: boat dock",
+        "bonus: waterfront"
+      ],
+      "watch_outs": [
+        "status: Active Under Contract (seller has accepted an offer; backup only)"
+      ],
+      "key_features": [
+        "Boat Dock",
+        "Rooftop",
+        "Garden",
+        "Home Office",
+        "Ocean View",
+        "Marble Floors",
+        "Garage"
+      ]
+    }
+  ],
+  "clarifying_questions": [],
+  "before_you_reach_out": [
+    "1 of the shortlisted homes are Active-Under-Contract or Pending \u2014 confirm availability before getting the buyer excited."
+  ],
+  "suggested_next_action": "Reach out within 24 hours with the top 2-3 matches, leading with 6707 NW 41st Street (Bal Harbour, $6.62M). Confirm budget and any open preferences, and offer to set up tours.",
+  "flags": [],
+  "confidence": 0.85,
+  "generated_by": "rule-based (offline, no API key)"
+}

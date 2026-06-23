@@ -1,0 +1,54 @@
+{
+  "lead_id": "LEAD-2026-004",
+  "received_at": "2026-06-19T14:48:00-04:00",
+  "channel": "referral",
+  "buyer_name": "Sofia Reyes",
+  "buyer_contact": {
+    "email": "[email protected]",
+    "phone": "305-555-0387"
+  },
+  "buyer_summary": "Sofia Reyes is looking for a home property in Miami (open on area), budget not stated. Context: investment intent \u2014 qualify on strategy (buy-and-hold / flip / STR), financing, and target return.",
+  "structured_criteria": {
+    "intent": "too_vague",
+    "referenced_property": null,
+    "locations": [
+      "(open)"
+    ],
+    "budget_target": null,
+    "budget_max": null,
+    "bedrooms": "home",
+    "property_types": [
+      "(open)"
+    ],
+    "must_have_features": [],
+    "nice_to_have_features": [],
+    "needs_we_cannot_match_on": [],
+    "timeline": null,
+    "urgency": null,
+    "special_considerations": [
+      "investment intent \u2014 qualify on strategy (buy-and-hold / flip / STR), financing, and target return"
+    ],
+    "extraction_confidence": 0.0
+  },
+  "recommended_properties": [],
+  "clarifying_questions": [
+    "What's your budget per property, and total capital to deploy?",
+    "Are you after buy-and-hold rentals, short-term/vacation rentals, or value-add/flips?",
+    "Any target neighborhoods, or open across Miami-Dade?",
+    "Cash or financed? And what timeline are you working toward?",
+    "What return are you underwriting to (cap rate / cash-on-cash)?"
+  ],
+  "before_you_reach_out": [
+    "The message doesn't give enough to go on (no budget, beds, area, or property type). Don't guess \u2014 open with a few qualifying questions."
+  ],
+  "suggested_next_action": "Reach out to qualify the buyer before sending any listings. Lead with the clarifying questions below; once you have budget, location and property type, re-run the search.",
+  "flags": [
+    {
+      "level": "caution",
+      "category": "clarification",
+      "message": "Inquiry is too open-ended to match responsibly \u2014 clarify before sending listings."
+    }
+  ],
+  "confidence": 0.0,
+  "generated_by": "rule-based (offline, no API key)"
+}

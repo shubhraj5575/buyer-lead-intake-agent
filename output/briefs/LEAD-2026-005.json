@@ -1,0 +1,75 @@
+{
+  "lead_id": "LEAD-2026-005",
+  "received_at": "2026-06-19T16:21:00-04:00",
+  "channel": "website_form",
+  "buyer_name": "Robert Klein",
+  "buyer_contact": {
+    "email": "[email protected]",
+    "phone": "305-555-0498"
+  },
+  "buyer_summary": "Robert Klein is asking about a specific property \u2014 1820 Bay Road (asking ~$1.25M) \u2014 and wants guidance on making an offer (considering ~$950K) and on the sellers' motivation. This is a pricing/negotiation question that needs a licensed agent, not an automated property match.",
+  "structured_criteria": {
+    "intent": "specific_listing",
+    "referenced_property": "1820 Bay Road",
+    "locations": [
+      "(open)"
+    ],
+    "budget_target": null,
+    "budget_max": null,
+    "bedrooms": "\u2014",
+    "property_types": [
+      "(open)"
+    ],
+    "must_have_features": [],
+    "nice_to_have_features": [],
+    "needs_we_cannot_match_on": [],
+    "timeline": null,
+    "urgency": null,
+    "special_considerations": [],
+    "extraction_confidence": 0.25
+  },
+  "recommended_properties": [
+    {
+      "listing_id": "MLS-100169",
+      "mls_number": "A90448089",
+      "address": "1820 Bay Road, Miami Beach",
+      "price": 1250000.0,
+      "price_display": "$1.25M",
+      "beds_baths_sqft": "4BR / 3.0BA / 50 sqft",
+      "property_type": "Single Family",
+      "status": "Active",
+      "match_score": null,
+      "why_it_matches": [
+        "This is the exact listing the buyer referenced (1820 Bay Road). Confirmed in the MLS at $1.25M, status Active."
+      ],
+      "watch_outs": [
+        "data note: implausible sqft (50)"
+      ],
+      "key_features": [
+        "Pool",
+        "Garage",
+        "Updated Kitchen",
+        "Large Lot"
+      ]
+    }
+  ],
+  "clarifying_questions": [
+    "Are you pre-approved / proof-of-funds ready, in case we move on an offer?",
+    "What's your absolute ceiling on this property?",
+    "What timeline are you working toward?"
+  ],
+  "before_you_reach_out": [
+    "Buyer referenced a real listing: 1820 Bay Road (Miami Beach), listed at $1.25M. The asking price they quoted matches our data.",
+    "\u2696\ufe0f NEEDS A HUMAN: the buyer wants advice on what to offer and the sellers' motivation. Pricing strategy is a licensed-agent judgment call, and our data has NO seller-motivation field \u2014 anything on motivation would be speculation. Don't quote an offer number over email."
+  ],
+  "suggested_next_action": "Have a licensed agent call the buyer to discuss offer strategy live (not in writing). Pull recent comps for the building/street and confirm current status before advising on price. Do not state a recommended offer number by email.",
+  "flags": [
+    {
+      "level": "critical",
+      "category": "needs_human",
+      "message": "Buyer is asking for offer-price strategy and seller motivation. These require a licensed agent's judgment and seller-side intel we don't have \u2014 do not commit to a number in writing."
+    }
+  ],
+  "confidence": 0.25,
+  "generated_by": "rule-based (offline, no API key)"
+}

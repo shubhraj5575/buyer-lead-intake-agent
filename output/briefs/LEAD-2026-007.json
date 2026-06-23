@@ -1,0 +1,198 @@
+{
+  "lead_id": "LEAD-2026-007",
+  "received_at": "2026-06-20T08:42:00-04:00",
+  "channel": "website_form",
+  "buyer_name": "Elena Vasquez",
+  "buyer_contact": {
+    "email": "[email protected]",
+    "phone": "305-555-0271"
+  },
+  "buyer_summary": "Elena Vasquez is looking for a 2-3 bedroom property in Coral Gables or Aventura, around $600K. Context: relocating from out of state \u2014 may need remote tours / extra context on neighborhoods; buying on behalf of elderly parents \u2014 accessibility & low-driving lifestyle matter.",
+  "structured_criteria": {
+    "intent": "standard",
+    "referenced_property": null,
+    "locations": [
+      "Coral Gables",
+      "Aventura"
+    ],
+    "budget_target": 600000.0,
+    "budget_max": 600000.0,
+    "bedrooms": "2-3 bedroom",
+    "property_types": [
+      "(open)"
+    ],
+    "must_have_features": [],
+    "nice_to_have_features": [],
+    "needs_we_cannot_match_on": [
+      "elevator access (not captured in the MLS feature data)",
+      "single-story / no-stairs layout (not captured in the MLS data)",
+      "proximity to amenities/walkability (no geo data in the MLS)"
+    ],
+    "timeline": null,
+    "urgency": null,
+    "special_considerations": [
+      "relocating from out of state \u2014 may need remote tours / extra context on neighborhoods",
+      "buying on behalf of elderly parents \u2014 accessibility & low-driving lifestyle matter"
+    ],
+    "extraction_confidence": 0.65
+  },
+  "recommended_properties": [
+    {
+      "listing_id": "MLS-100226",
+      "mls_number": "A40281491",
+      "address": "2253 Biscayne Boulevard, Aventura",
+      "price": 445000.0,
+      "price_display": "$445K",
+      "beds_baths_sqft": "3BR / 3.5BA / 1579 sqft",
+      "property_type": "Townhouse",
+      "status": "Active Under Contract",
+      "match_score": 0.98,
+      "why_it_matches": [
+        "$445,000 is within budget",
+        "3BR fits the requested 2-3",
+        "in Aventura (a requested area)"
+      ],
+      "watch_outs": [
+        "status: Active Under Contract (seller has accepted an offer; backup only)"
+      ],
+      "key_features": [
+        "Hurricane Impact Windows",
+        "Walk-in Closet",
+        "Gated Community",
+        "Hardwood Floors",
+        "Rooftop",
+        "Smart Home",
+        "Balcony"
+      ]
+    },
+    {
+      "listing_id": "MLS-100017",
+      "mls_number": "A24464073",
+      "address": "4883 Hibiscus Drive, Aventura",
+      "price": 485000.0,
+      "price_display": "$485K",
+      "beds_baths_sqft": "4BR / 4.5BA / 2671 sqft",
+      "property_type": "Villa",
+      "status": "Active",
+      "match_score": 0.95,
+      "why_it_matches": [
+        "$485,000 is within budget",
+        "in Aventura (a requested area)"
+      ],
+      "watch_outs": [
+        "4BR is larger than the 2-3BR requested"
+      ],
+      "key_features": [
+        "Garage",
+        "Walk-in Closet",
+        "Waterfront",
+        "Granite Countertops",
+        "Gated Community",
+        "Hurricane Impact Windows"
+      ]
+    },
+    {
+      "listing_id": "MLS-100161",
+      "mls_number": "A29232735",
+      "address": "7504 Harbor Drive, Aventura",
+      "price": 445000.0,
+      "price_display": "$445K",
+      "beds_baths_sqft": "4BR / 2.0BA / 1979 sqft",
+      "property_type": "Condo",
+      "status": "Active",
+      "match_score": 0.95,
+      "why_it_matches": [
+        "$445,000 is within budget",
+        "in Aventura (a requested area)"
+      ],
+      "watch_outs": [
+        "4BR is larger than the 2-3BR requested"
+      ],
+      "key_features": [
+        "Marble Floors",
+        "Pool",
+        "Home Office",
+        "Smart Home",
+        "Hurricane Impact Windows",
+        "Updated Kitchen"
+      ]
+    },
+    {
+      "listing_id": "MLS-100281",
+      "mls_number": "A66434872",
+      "address": "8411 Harbor Drive, Aventura",
+      "price": 452000.0,
+      "price_display": "$452K",
+      "beds_baths_sqft": "4BR / 1.5BA / 2100 sqft",
+      "property_type": "Condo",
+      "status": "Active",
+      "match_score": 0.95,
+      "why_it_matches": [
+        "$452,000 is within budget",
+        "in Aventura (a requested area)"
+      ],
+      "watch_outs": [
+        "4BR is larger than the 2-3BR requested"
+      ],
+      "key_features": [
+        "Tennis Court",
+        "Rooftop",
+        "Terrace",
+        "Boat Dock"
+      ]
+    },
+    {
+      "listing_id": "MLS-100284",
+      "mls_number": "A44537812",
+      "address": "5226 Jefferson Avenue, Aventura",
+      "price": 443000.0,
+      "price_display": "$443K",
+      "beds_baths_sqft": "4BR / 4.5BA / 2728 sqft",
+      "property_type": "Single Family",
+      "status": "Active",
+      "match_score": 0.95,
+      "why_it_matches": [
+        "$443,000 is within budget",
+        "in Aventura (a requested area)"
+      ],
+      "watch_outs": [
+        "4BR is larger than the 2-3BR requested"
+      ],
+      "key_features": [
+        "Balcony",
+        "Updated Kitchen",
+        "Granite Countertops",
+        "Terrace",
+        "Stainless Steel Appliances",
+        "Concierge"
+      ]
+    }
+  ],
+  "clarifying_questions": [],
+  "before_you_reach_out": [
+    "Buyer wants elevator access (not captured in the MLS feature data); our MLS data can't confirm this \u2014 check during follow-up.",
+    "Buyer wants single-story / no-stairs layout (not captured in the MLS data); our MLS data can't confirm this \u2014 check during follow-up.",
+    "Buyer wants proximity to amenities/walkability (no geo data in the MLS); our MLS data can't confirm this \u2014 check during follow-up.",
+    "1 of the shortlisted homes are Active-Under-Contract or Pending \u2014 confirm availability before getting the buyer excited."
+  ],
+  "suggested_next_action": "Reach out within 24 hours with the top 2-3 matches, leading with 2253 Biscayne Boulevard (Aventura, $445K). Confirm budget and any open preferences, and offer to set up tours.",
+  "flags": [
+    {
+      "level": "caution",
+      "category": "data_gap",
+      "message": "Buyer asked for elevator access (not captured in the MLS feature data) \u2014 verify manually."
+    },
+    {
+      "level": "caution",
+      "category": "data_gap",
+      "message": "Buyer asked for single-story / no-stairs layout (not captured in the MLS data) \u2014 verify manually."
+    },
+    {
+      "level": "caution",
+      "category": "data_gap",
+      "message": "Buyer asked for proximity to amenities/walkability (no geo data in the MLS) \u2014 verify manually."
+    }
+  ],
+  "confidence": 0.65,
+  "generated_by": "rule-based (offline, no API key)"
+}

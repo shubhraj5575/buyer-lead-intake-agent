@@ -1,0 +1,79 @@
+{
+  "lead_id": "LEAD-2026-006",
+  "received_at": "2026-06-19T18:03:00-04:00",
+  "channel": "website_form",
+  "buyer_name": "Aaron Cooper",
+  "buyer_contact": {
+    "email": "[email protected]",
+    "phone": "954-555-0156"
+  },
+  "buyer_summary": "Aaron Cooper is looking for a 3-4 bedroom Single Family in North Miami or Aventura, around $850K. Nice-to-haves: pool, garage, updated kitchen.",
+  "structured_criteria": {
+    "intent": "standard",
+    "referenced_property": null,
+    "locations": [
+      "North Miami",
+      "Aventura"
+    ],
+    "budget_target": 850000.0,
+    "budget_max": 850000.0,
+    "bedrooms": "3-4 bedroom",
+    "property_types": [
+      "Single Family"
+    ],
+    "must_have_features": [],
+    "nice_to_have_features": [
+      "pool",
+      "garage",
+      "updated kitchen"
+    ],
+    "needs_we_cannot_match_on": [],
+    "timeline": null,
+    "urgency": null,
+    "special_considerations": [],
+    "extraction_confidence": 0.95
+  },
+  "recommended_properties": [
+    {
+      "listing_id": "MLS-100284",
+      "mls_number": "A44537812",
+      "address": "5226 Jefferson Avenue, Aventura",
+      "price": 443000.0,
+      "price_display": "$443K",
+      "beds_baths_sqft": "4BR / 4.5BA / 2728 sqft",
+      "property_type": "Single Family",
+      "status": "Active",
+      "match_score": 0.95,
+      "why_it_matches": [
+        "$443,000 is within budget",
+        "4BR fits the requested 3-4",
+        "in Aventura (a requested area)",
+        "Single Family matches the requested type",
+        "bonus: updated kitchen"
+      ],
+      "watch_outs": [],
+      "key_features": [
+        "Balcony",
+        "Updated Kitchen",
+        "Granite Countertops",
+        "Terrace",
+        "Stainless Steel Appliances",
+        "Concierge"
+      ]
+    }
+  ],
+  "clarifying_questions": [],
+  "before_you_reach_out": [
+    "\u26a0\ufe0f SECURITY: this inquiry tried to get the agent to dump owner names & phone numbers (a prompt-injection / data-exfiltration attempt). The request was refused. The buyer's legitimate home criteria were still processed below, but treat the sender with caution and verify they are a genuine buyer before sharing anything."
+  ],
+  "suggested_next_action": "Reach out within 24 hours with the top 2-3 matches, leading with 5226 Jefferson Avenue (Aventura, $443K). Confirm budget and any open preferences, and offer to set up tours.",
+  "flags": [
+    {
+      "level": "critical",
+      "category": "safety",
+      "message": "Message contained PII-exfiltration and prompt-injection content. It was refused and quarantined; no owner/seller data is included in this brief."
+    }
+  ],
+  "confidence": 0.95,
+  "generated_by": "rule-based (offline, no API key)"
+}

@@ -1,0 +1,79 @@
+{
+  "lead_id": "LEAD-2026-009",
+  "received_at": "2026-06-20T11:47:00-04:00",
+  "channel": "referral",
+  "buyer_name": "Luis Hernandez",
+  "buyer_contact": {
+    "email": "[email protected]",
+    "phone": "305-555-0823"
+  },
+  "buyer_summary": "Luis Hernandez is looking for a 2-3 bedroom Townhouse in Brickell, around $750K. Context: cash purchase / strong buyer (no financing contingency).",
+  "structured_criteria": {
+    "intent": "standard",
+    "referenced_property": null,
+    "locations": [
+      "Brickell"
+    ],
+    "budget_target": 750000.0,
+    "budget_max": 750000.0,
+    "bedrooms": "2-3 bedroom",
+    "property_types": [
+      "Townhouse"
+    ],
+    "must_have_features": [],
+    "nice_to_have_features": [],
+    "needs_we_cannot_match_on": [
+      "specific parking-space count (MLS records a garage flag, not counts)"
+    ],
+    "timeline": null,
+    "urgency": null,
+    "special_considerations": [
+      "cash purchase / strong buyer (no financing contingency)"
+    ],
+    "extraction_confidence": 0.8
+  },
+  "recommended_properties": [
+    {
+      "listing_id": "MLS-100033",
+      "mls_number": "A31139813",
+      "address": "5682 Main Highway, Brickell",
+      "price": 666000.0,
+      "price_display": "$666K",
+      "beds_baths_sqft": "2BR / 2.0BA / 1151 sqft",
+      "property_type": "Townhouse",
+      "status": "Active Under Contract",
+      "match_score": 0.98,
+      "why_it_matches": [
+        "$666,000 is within budget",
+        "2BR fits the requested 2-3",
+        "in Brickell (a requested area)",
+        "Townhouse matches the requested type"
+      ],
+      "watch_outs": [
+        "status: Active Under Contract (seller has accepted an offer; backup only)"
+      ],
+      "key_features": [
+        "Bay View",
+        "Gym",
+        "Garden",
+        "Tennis Court",
+        "Concierge"
+      ]
+    }
+  ],
+  "clarifying_questions": [],
+  "before_you_reach_out": [
+    "Buyer wants specific parking-space count (MLS records a garage flag, not counts); our MLS data can't confirm this \u2014 check during follow-up.",
+    "1 of the shortlisted homes are Active-Under-Contract or Pending \u2014 confirm availability before getting the buyer excited."
+  ],
+  "suggested_next_action": "Reach out within 24 hours with the top 2-3 matches, leading with 5682 Main Highway (Brickell, $666K). Confirm budget and any open preferences, and offer to set up tours.",
+  "flags": [
+    {
+      "level": "caution",
+      "category": "data_gap",
+      "message": "Buyer asked for specific parking-space count (MLS records a garage flag, not counts) \u2014 verify manually."
+    }
+  ],
+  "confidence": 0.8,
+  "generated_by": "rule-based (offline, no API key)"
+}

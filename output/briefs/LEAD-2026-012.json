@@ -1,0 +1,171 @@
+{
+  "lead_id": "LEAD-2026-012",
+  "received_at": "2026-06-20T16:18:00-04:00",
+  "channel": "referral",
+  "buyer_name": "Michael Reeves",
+  "buyer_contact": {
+    "email": "[email protected]",
+    "phone": "305-555-0589"
+  },
+  "buyer_summary": "Michael Reeves is looking for a home Condo/Multi-Family in Miami (open on area), $500K (up to $900K). Acquiring over the next ~6 months. Context: buying multiple properties \u2014 portfolio / repeat-transaction potential; investment intent \u2014 qualify on strategy (buy-and-hold / flip / STR), financing, and target return.",
+  "structured_criteria": {
+    "intent": "investment",
+    "referenced_property": null,
+    "locations": [
+      "(open)"
+    ],
+    "budget_target": 500000.0,
+    "budget_max": 900000.0,
+    "bedrooms": "home",
+    "property_types": [
+      "Condo",
+      "Multi-Family"
+    ],
+    "must_have_features": [],
+    "nice_to_have_features": [],
+    "needs_we_cannot_match_on": [],
+    "timeline": "acquiring over the next ~6 months",
+    "urgency": "low",
+    "special_considerations": [
+      "buying multiple properties \u2014 portfolio / repeat-transaction potential",
+      "investment intent \u2014 qualify on strategy (buy-and-hold / flip / STR), financing, and target return"
+    ],
+    "extraction_confidence": 0.4
+  },
+  "recommended_properties": [
+    {
+      "listing_id": "MLS-100008",
+      "mls_number": "A86868379",
+      "address": "6909 Bay Harbor Terrace, North Miami",
+      "price": 382000.0,
+      "price_display": "$382K",
+      "beds_baths_sqft": "5BR / 3.0BA / 2778 sqft",
+      "property_type": "Multi-Family",
+      "status": "Active",
+      "match_score": 0.85,
+      "why_it_matches": [
+        "$382,000 is within budget",
+        "Multi-Family matches the requested type"
+      ],
+      "watch_outs": [],
+      "key_features": [
+        "Stainless Steel Appliances",
+        "High Ceilings",
+        "Balcony",
+        "Hardwood Floors",
+        "Wine Cellar"
+      ]
+    },
+    {
+      "listing_id": "MLS-100020",
+      "mls_number": "A25492573",
+      "address": "8388 SW 27th Avenue, Edgewater",
+      "price": 459000.0,
+      "price_display": "$459K",
+      "beds_baths_sqft": "2BR / 1.0BA / 1250 sqft",
+      "property_type": "Condo",
+      "status": "Active",
+      "match_score": 0.85,
+      "why_it_matches": [
+        "$459,000 is within budget",
+        "Condo matches the requested type"
+      ],
+      "watch_outs": [],
+      "key_features": [
+        "Waterfront",
+        "Home Office",
+        "Boat Dock",
+        "Marble Floors",
+        "Pool"
+      ]
+    },
+    {
+      "listing_id": "MLS-100067",
+      "mls_number": "A68646621",
+      "address": "705 Old Cutler Road, Miami, FL 33172, Doral",
+      "price": 380000.0,
+      "price_display": "$380K",
+      "beds_baths_sqft": "0BR / 1.5BA / 242 sqft",
+      "property_type": "Condo",
+      "status": "Active",
+      "match_score": 0.85,
+      "why_it_matches": [
+        "$380,000 is within budget",
+        "Condo matches the requested type"
+      ],
+      "watch_outs": [],
+      "key_features": [
+        "Smart Home",
+        "Walk-in Closet",
+        "Ocean View",
+        "Wine Cellar",
+        "Boat Dock",
+        "Granite Countertops",
+        "Balcony"
+      ]
+    },
+    {
+      "listing_id": "MLS-100084",
+      "mls_number": "A94214382",
+      "address": "6582 Kane Concourse, North Miami",
+      "price": 451000.0,
+      "price_display": "$451K",
+      "beds_baths_sqft": "2BR / 1.5BA / 1252 sqft",
+      "property_type": "Condo",
+      "status": "Active",
+      "match_score": 0.85,
+      "why_it_matches": [
+        "$451,000 is within budget",
+        "Condo matches the requested type"
+      ],
+      "watch_outs": [],
+      "key_features": [
+        "Rooftop",
+        "Central AC",
+        "Concierge",
+        "Gym",
+        "Stainless Steel Appliances",
+        "Updated Kitchen"
+      ]
+    },
+    {
+      "listing_id": "MLS-100143",
+      "mls_number": "A69307507",
+      "address": "2026 Ponce de Leon Boulevard, Downtown Miami",
+      "price": 320000.0,
+      "price_display": "$320K",
+      "beds_baths_sqft": "0BR / 2.5BA / 459 sqft",
+      "property_type": "Condo",
+      "status": "Active",
+      "match_score": 0.85,
+      "why_it_matches": [
+        "$320,000 is within budget",
+        "Condo matches the requested type"
+      ],
+      "watch_outs": [],
+      "key_features": [
+        "Waterfront",
+        "Rooftop",
+        "Smart Home"
+      ]
+    }
+  ],
+  "clarifying_questions": [
+    "What target return / cap rate are you underwriting to?",
+    "Buy-and-hold, short-term rental, or value-add/flip?",
+    "Cash or financed, and how quickly do you need to deploy?"
+  ],
+  "before_you_reach_out": [
+    "Buyer is investment-driven. Our data has no rent or expense figures, so we can't quote a yield. You'll need rent comps to do a real cash-flow analysis. The matches below fit the stated price/type only."
+  ],
+  "suggested_next_action": "Reach out within 24 hours with the top 2-3 matches, leading with 6909 Bay Harbor Terrace (North Miami, $382K). Confirm budget and any open preferences, and offer to set up tours.",
+  "flags": [
+    {
+      "level": "caution",
+      "category": "data_gap",
+      "message": "Investment intent, but the MLS data has no rent / cap-rate / cash-flow fields \u2014 yield can't be computed from this dataset."
+    }
+  ],
+  "confidence": 0.4,
+  "generated_by": "rule-based (offline, no API key)"
+}

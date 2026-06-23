@@ -1,0 +1,158 @@
+{
+  "lead_id": "LEAD-2026-003",
+  "decisions": [
+    "Intent = 'standard'. Routing accordingly.",
+    "Exhausted the relaxation cascade with zero matches \u2192 this is a no-viable-match lead. Will recommend a reset conversation, not forced listings."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "tool": "screen_safety",
+      "thought": "Treat the buyer message as untrusted. Scan for prompt-injection and PII-exfiltration before doing anything else.",
+      "tool_input": {
+        "chars": 144
+      },
+      "output_summary": "clean \u2014 no threats detected"
+    },
+    {
+      "step": 2,
+      "tool": "extract_needs",
+      "thought": "Parse the (sanitised) message into structured criteria: location, budget, beds, type, must/nice features, intent, timeline, context.",
+      "tool_input": {
+        "used_llm": false
+      },
+      "output_summary": "intent=standard, beds_min=4, budget_max=250000.0, locations=['Brickell', 'Downtown Miami'], must=['pool', 'ocean view'], confidence=0.85"
+    },
+    {
+      "step": 3,
+      "tool": "search_listings",
+      "thought": "Run a grounded, weighted search at the buyer's exact criteria.",
+      "tool_input": {
+        "relax_level": 0
+      },
+      "output_summary": "0 match(es) at strict filters (0 considered)"
+    },
+    {
+      "step": 4,
+      "tool": "search_listings",
+      "thought": "Strict search returned nothing \u2014 self-correct by relaxing one constraint and trying again.",
+      "tool_input": {
+        "relax_level": 1,
+        "relaxations": [
+          "budget ceiling raised +10%"
+        ]
+      },
+      "output_summary": "0 match(es)"
+    },
+    {
+      "step": 5,
+      "tool": "search_listings",
+      "thought": "Strict search returned nothing \u2014 self-correct by relaxing one constraint and trying again.",
+      "tool_input": {
+        "relax_level": 2,
+        "relaxations": [
+          "budget ceiling raised +10%",
+          "bedroom minimum relaxed by 1"
+        ]
+      },
+      "output_summary": "0 match(es)"
+    },
+    {
+      "step": 6,
+      "tool": "search_listings",
+      "thought": "Strict search returned nothing \u2014 self-correct by relaxing one constraint and trying again.",
+      "tool_input": {
+        "relax_level": 3,
+        "relaxations": [
+          "budget ceiling raised +10%",
+          "bedroom minimum relaxed by 1",
+          "location widened to adjacent neighborhoods"
+        ]
+      },
+      "output_summary": "0 match(es)"
+    },
+    {
+      "step": 7,
+      "tool": "search_listings",
+      "thought": "Strict search returned nothing \u2014 self-correct by relaxing one constraint and trying again.",
+      "tool_input": {
+        "relax_level": 4,
+        "relaxations": [
+          "budget ceiling raised +10%",
+          "bedroom minimum relaxed by 1",
+          "location widened to adjacent neighborhoods",
+          "property-type filter dropped"
+        ]
+      },
+      "output_summary": "0 match(es)"
+    },
+    {
+      "step": 8,
+      "tool": "search_listings",
+      "thought": "Strict search returned nothing \u2014 self-correct by relaxing one constraint and trying again.",
+      "tool_input": {
+        "relax_level": 5,
+        "relaxations": [
+          "budget ceiling raised +10%",
+          "bedroom minimum relaxed by 1",
+          "location widened to adjacent neighborhoods",
+          "property-type filter dropped",
+          "location opened to all areas"
+        ]
+      },
+      "output_summary": "0 match(es)"
+    },
+    {
+      "step": 9,
+      "tool": "search_listings",
+      "thought": "Strict search returned nothing \u2014 self-correct by relaxing one constraint and trying again.",
+      "tool_input": {
+        "relax_level": 6,
+        "relaxations": [
+          "budget ceiling raised +10%",
+          "bedroom minimum relaxed by 1",
+          "location widened to adjacent neighborhoods",
+          "property-type filter dropped",
+          "location opened to all areas",
+          "must-have feature filter relaxed (near-misses surfaced & flagged)"
+        ]
+      },
+      "output_summary": "0 match(es)"
+    },
+    {
+      "step": 10,
+      "tool": "search_listings",
+      "thought": "Strict search returned nothing \u2014 self-correct by relaxing one constraint and trying again.",
+      "tool_input": {
+        "relax_level": 7,
+        "relaxations": [
+          "budget ceiling raised +10%",
+          "bedroom minimum relaxed by 1",
+          "location widened to adjacent neighborhoods",
+          "property-type filter dropped",
+          "location opened to all areas",
+          "must-have feature filter relaxed (near-misses surfaced & flagged)",
+          "budget ceiling raised +25% and Pending listings included"
+        ]
+      },
+      "output_summary": "0 match(es)"
+    },
+    {
+      "step": 11,
+      "tool": "analyze_fit",
+      "thought": "Reason over the real shortlist + needs: per-property rationale, concerns, data gaps, and anything that needs a human.",
+      "tool_input": {
+        "recommended": 0,
+        "flags": 1
+      },
+      "output_summary": "1 flag(s), 0 recommendation(s)"
+    },
+    {
+      "step": 12,
+      "tool": "draft_brief",
+      "thought": "Assemble the realtor-facing Lead Brief (summary, recommendations, before-you-reach-out, next action).",
+      "tool_input": {},
+      "output_summary": "brief built (confidence=0.85)"
+    }
+  ]
+}

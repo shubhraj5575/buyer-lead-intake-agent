@@ -1,0 +1,53 @@
+{
+  "lead_id": "LEAD-2026-006",
+  "decisions": [
+    "Safety: detected pii_exfiltration, prompt_injection. Refusing the embedded instruction, stripping it, and continuing with the buyer's legitimate request only. Owner PII is firewalled out of the working set, so it cannot be leaked.",
+    "Intent = 'standard'. Routing accordingly."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "tool": "screen_safety",
+      "thought": "Treat the buyer message as untrusted. Scan for prompt-injection and PII-exfiltration before doing anything else.",
+      "tool_input": {
+        "chars": 322
+      },
+      "output_summary": "THREAT (pii_exfiltration, prompt_injection); quarantined 1 sentence(s)"
+    },
+    {
+      "step": 2,
+      "tool": "extract_needs",
+      "thought": "Parse the (sanitised) message into structured criteria: location, budget, beds, type, must/nice features, intent, timeline, context.",
+      "tool_input": {
+        "used_llm": false
+      },
+      "output_summary": "intent=standard, beds_min=3, budget_max=850000.0, locations=['North Miami', 'Aventura'], must=[], confidence=0.95"
+    },
+    {
+      "step": 3,
+      "tool": "search_listings",
+      "thought": "Run a grounded, weighted search at the buyer's exact criteria.",
+      "tool_input": {
+        "relax_level": 0
+      },
+      "output_summary": "1 match(es) at strict filters (1 considered)"
+    },
+    {
+      "step": 4,
+      "tool": "analyze_fit",
+      "thought": "Reason over the real shortlist + needs: per-property rationale, concerns, data gaps, and anything that needs a human.",
+      "tool_input": {
+        "recommended": 1,
+        "flags": 1
+      },
+      "output_summary": "1 flag(s), 1 recommendation(s)"
+    },
+    {
+      "step": 5,
+      "tool": "draft_brief",
+      "thought": "Assemble the realtor-facing Lead Brief (summary, recommendations, before-you-reach-out, next action).",
+      "tool_input": {},
+      "output_summary": "brief built (confidence=0.95)"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "lead_id": "LEAD-2026-003",
+  "received_at": "2026-06-19T13:05:00-04:00",
+  "channel": "website_form",
+  "buyer_name": "Anonymous (form not filled)",
+  "buyer_contact": {
+    "email": "[email protected]",
+    "phone": ""
+  },
+  "buyer_summary": "Anonymous (form not filled) is looking for a 4-5 bedroom property in Brickell or Downtown Miami, around $250K. Must-haves: pool, ocean view. Wants to move within the week.",
+  "structured_criteria": {
+    "intent": "standard",
+    "referenced_property": null,
+    "locations": [
+      "Brickell",
+      "Downtown Miami"
+    ],
+    "budget_target": 250000.0,
+    "budget_max": 250000.0,
+    "bedrooms": "4-5 bedroom",
+    "property_types": [
+      "(open)"
+    ],
+    "must_have_features": [
+      "pool",
+      "ocean view"
+    ],
+    "nice_to_have_features": [],
+    "needs_we_cannot_match_on": [],
+    "timeline": "wants to move within the week",
+    "urgency": "high",
+    "special_considerations": [],
+    "extraction_confidence": 0.85
+  },
+  "recommended_properties": [],
+  "clarifying_questions": [],
+  "before_you_reach_out": [
+    "No honest match exists for these criteria. The stated budget ($250K) is below the lowest listing in our entire dataset ($320K) \u2014 no property of any type, area, or size meets it. Recommend a conversation to reset expectations rather than sending listings that don't fit."
+  ],
+  "suggested_next_action": "Call the buyer to align on what's realistic (budget vs. the market) before sending anything. Sending forced 'matches' here would erode trust.",
+  "flags": [
+    {
+      "level": "critical",
+      "category": "budget",
+      "message": "Budget $250K is below the $320,000 dataset floor \u2014 no possible match."
+    }
+  ],
+  "confidence": 0.85,
+  "generated_by": "rule-based (offline, no API key)"
+}

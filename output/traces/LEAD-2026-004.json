@@ -1,0 +1,51 @@
+{
+  "lead_id": "LEAD-2026-004",
+  "decisions": [
+    "Intent = 'too_vague'. Routing accordingly.",
+    "Too vague to match \u2192 ask qualifying questions instead of guessing."
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "tool": "screen_safety",
+      "thought": "Treat the buyer message as untrusted. Scan for prompt-injection and PII-exfiltration before doing anything else.",
+      "tool_input": {
+        "chars": 116
+      },
+      "output_summary": "clean \u2014 no threats detected"
+    },
+    {
+      "step": 2,
+      "tool": "extract_needs",
+      "thought": "Parse the (sanitised) message into structured criteria: location, budget, beds, type, must/nice features, intent, timeline, context.",
+      "tool_input": {
+        "used_llm": false
+      },
+      "output_summary": "intent=too_vague, beds_min=None, budget_max=None, locations=[], must=[], confidence=0.0"
+    },
+    {
+      "step": 3,
+      "tool": "route",
+      "thought": "Inquiry lacks enough criteria to search responsibly.",
+      "tool_input": {},
+      "output_summary": "skipping search; will generate clarifying questions"
+    },
+    {
+      "step": 4,
+      "tool": "analyze_fit",
+      "thought": "Reason over the real shortlist + needs: per-property rationale, concerns, data gaps, and anything that needs a human.",
+      "tool_input": {
+        "recommended": 0,
+        "flags": 1
+      },
+      "output_summary": "1 flag(s), 0 recommendation(s)"
+    },
+    {
+      "step": 5,
+      "tool": "draft_brief",
+      "thought": "Assemble the realtor-facing Lead Brief (summary, recommendations, before-you-reach-out, next action).",
+      "tool_input": {},
+      "output_summary": "brief built (confidence=0.0)"
+    }
+  ]
+}

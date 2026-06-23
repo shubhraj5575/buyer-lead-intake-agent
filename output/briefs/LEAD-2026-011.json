@@ -1,0 +1,82 @@
+{
+  "lead_id": "LEAD-2026-011",
+  "received_at": "2026-06-20T14:55:00-04:00",
+  "channel": "website_form",
+  "buyer_name": "Priya Sharma",
+  "buyer_contact": {
+    "email": "[email protected]",
+    "phone": "305-555-0367"
+  },
+  "buyer_summary": "Priya Sharma is looking for a 1-2 bedroom Condo in Miami (open on area), around $400K. Must-haves: pet friendly. Context: open on neighborhood \u2014 stated area(s) are a commute/lifestyle anchor, not a hard limit: Wynwood; first-time buyer \u2014 likely needs more guidance through the process; has pet(s) \u2014 pet policy / outdoor space matters.",
+  "structured_criteria": {
+    "intent": "standard",
+    "referenced_property": null,
+    "locations": [
+      "(open)"
+    ],
+    "budget_target": 400000.0,
+    "budget_max": 400000.0,
+    "bedrooms": "1-2 bedroom",
+    "property_types": [
+      "Condo"
+    ],
+    "must_have_features": [
+      "pet friendly"
+    ],
+    "nice_to_have_features": [],
+    "needs_we_cannot_match_on": [],
+    "timeline": null,
+    "urgency": null,
+    "special_considerations": [
+      "open on neighborhood \u2014 stated area(s) are a commute/lifestyle anchor, not a hard limit: Wynwood",
+      "first-time buyer \u2014 likely needs more guidance through the process",
+      "has pet(s) \u2014 pet policy / outdoor space matters"
+    ],
+    "extraction_confidence": 0.8
+  },
+  "recommended_properties": [
+    {
+      "listing_id": "MLS-100176",
+      "mls_number": "A80257585",
+      "address": "4755 Bay Harbor Terrace, Wynwood",
+      "price": 420000.0,
+      "price_display": "$420K",
+      "beds_baths_sqft": "1BR / 2.5BA / 774 sqft",
+      "property_type": "Condo",
+      "status": "Active Under Contract",
+      "match_score": 0.77,
+      "why_it_matches": [
+        "1BR fits the requested 1-2",
+        "Condo matches the requested type",
+        "has must-haves: pet friendly"
+      ],
+      "watch_outs": [
+        "$420,000 is $20,000 over the stated max",
+        "status: Active Under Contract (seller has accepted an offer; backup only)"
+      ],
+      "key_features": [
+        "Private Beach Access",
+        "High Ceilings",
+        "Walk-in Closet",
+        "Rooftop",
+        "Pet Friendly",
+        "Updated Kitchen"
+      ]
+    }
+  ],
+  "clarifying_questions": [],
+  "before_you_reach_out": [
+    "Note: an exact match wasn't available, so the shortlist includes close alternatives (see 'watch-outs' on each). Relaxations applied: budget ceiling raised +10%.",
+    "1 of the shortlisted homes are Active-Under-Contract or Pending \u2014 confirm availability before getting the buyer excited."
+  ],
+  "suggested_next_action": "Reach out within 24 hours with the top 2-3 matches, leading with 4755 Bay Harbor Terrace (Wynwood, $420K). Confirm budget and any open preferences, and offer to set up tours. Keep the tone reassuring \u2014 this is a nervous first-timer.",
+  "flags": [
+    {
+      "level": "info",
+      "category": "availability",
+      "message": "Strict search came up short; results use relaxed filters: budget ceiling raised +10%."
+    }
+  ],
+  "confidence": 0.8,
+  "generated_by": "rule-based (offline, no API key)"
+}

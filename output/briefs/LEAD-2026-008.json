@@ -1,0 +1,91 @@
+{
+  "lead_id": "LEAD-2026-008",
+  "received_at": "2026-06-20T10:15:00-04:00",
+  "channel": "website_form",
+  "buyer_name": "Jennifer Walsh",
+  "buyer_contact": {
+    "email": "[email protected]",
+    "phone": "305-555-0612"
+  },
+  "buyer_summary": "Jennifer Walsh is looking for a 4-5 bedroom property in Coral Gables or Coconut Grove, $1.20M (up to $1.40M). Must-haves: home office. Nice-to-haves: pool, pet friendly. Timeline flexible. Context: remote worker(s) \u2014 home office / connectivity likely important; has pet(s) \u2014 pet policy / outdoor space matters.",
+  "structured_criteria": {
+    "intent": "standard",
+    "referenced_property": null,
+    "locations": [
+      "Coral Gables",
+      "Coconut Grove"
+    ],
+    "budget_target": 1200000.0,
+    "budget_max": 1400000.0,
+    "bedrooms": "4-5 bedroom",
+    "property_types": [
+      "(open)"
+    ],
+    "must_have_features": [
+      "home office"
+    ],
+    "nice_to_have_features": [
+      "pool",
+      "pet friendly"
+    ],
+    "needs_we_cannot_match_on": [
+      "school quality/zoning (not in the MLS dataset)"
+    ],
+    "timeline": "timeline flexible",
+    "urgency": "low",
+    "special_considerations": [
+      "remote worker(s) \u2014 home office / connectivity likely important",
+      "has pet(s) \u2014 pet policy / outdoor space matters"
+    ],
+    "extraction_confidence": 0.85
+  },
+  "recommended_properties": [
+    {
+      "listing_id": "MLS-100298",
+      "mls_number": "A80610004",
+      "address": "2470 Ponce de Leon Boulevard, Coral Gables",
+      "price": 1458000.0,
+      "price_display": "$1.46M",
+      "beds_baths_sqft": "4BR / 5.0BA / 2769 sqft",
+      "property_type": "Villa",
+      "status": "Active",
+      "match_score": 0.78,
+      "why_it_matches": [
+        "4BR fits the requested 4-5",
+        "in Coral Gables (a requested area)",
+        "has must-haves: home office",
+        "bonus: pool"
+      ],
+      "watch_outs": [
+        "$1,458,000 is $58,000 over the stated max"
+      ],
+      "key_features": [
+        "Home Office",
+        "Stainless Steel Appliances",
+        "Central AC",
+        "Terrace",
+        "Pool"
+      ]
+    }
+  ],
+  "clarifying_questions": [],
+  "before_you_reach_out": [
+    "Buyer wants school quality/zoning (not in the MLS dataset); our MLS data can't confirm this \u2014 check during follow-up.",
+    "Note: an exact match wasn't available, so the shortlist includes close alternatives (see 'watch-outs' on each). Relaxations applied: budget ceiling raised +10%."
+  ],
+  "suggested_next_action": "Reach out within 24 hours with the top 2-3 matches, leading with 2470 Ponce de Leon Boulevard (Coral Gables, $1.46M). Confirm budget and any open preferences, and offer to set up tours.",
+  "flags": [
+    {
+      "level": "caution",
+      "category": "data_gap",
+      "message": "Buyer asked for school quality/zoning (not in the MLS dataset) \u2014 verify manually."
+    },
+    {
+      "level": "info",
+      "category": "availability",
+      "message": "Strict search came up short; results use relaxed filters: budget ceiling raised +10%."
+    }
+  ],
+  "confidence": 0.85,
+  "generated_by": "rule-based (offline, no API key)"
+}

@@ -1,0 +1,134 @@
+{
+  "lead_id": "LEAD-2026-001",
+  "received_at": "2026-06-19T09:14:00-04:00",
+  "channel": "website_form",
+  "buyer_name": "Marcus Thompson",
+  "buyer_contact": {
+    "email": "[email protected]",
+    "phone": "305-555-0142"
+  },
+  "buyer_summary": "Marcus Thompson is looking for a 2-3 bedroom Condo in Brickell or Downtown Miami, around $700K. Nice-to-haves: gym, balcony. Move-in target around august. Context: relocating from out of state \u2014 may need remote tours / extra context on neighborhoods; has pet(s) \u2014 pet policy / outdoor space matters.",
+  "structured_criteria": {
+    "intent": "standard",
+    "referenced_property": null,
+    "locations": [
+      "Brickell",
+      "Downtown Miami"
+    ],
+    "budget_target": 700000.0,
+    "budget_max": 700000.0,
+    "bedrooms": "2-3 bedroom",
+    "property_types": [
+      "Condo"
+    ],
+    "must_have_features": [],
+    "nice_to_have_features": [
+      "gym",
+      "balcony"
+    ],
+    "needs_we_cannot_match_on": [
+      "city/skyline view (MLS only records ocean/bay view)"
+    ],
+    "timeline": "move-in target around August",
+    "urgency": "medium",
+    "special_considerations": [
+      "relocating from out of state \u2014 may need remote tours / extra context on neighborhoods",
+      "has pet(s) \u2014 pet policy / outdoor space matters"
+    ],
+    "extraction_confidence": 0.95
+  },
+  "recommended_properties": [
+    {
+      "listing_id": "MLS-100261",
+      "mls_number": "A28058430",
+      "address": "4759 Hibiscus Drive, Downtown Miami",
+      "price": 594000.0,
+      "price_display": "$594K",
+      "beds_baths_sqft": "3BR / 3.0BA / 1992 sqft",
+      "property_type": "Condo",
+      "status": "Active",
+      "match_score": 0.96,
+      "why_it_matches": [
+        "$594,000 is within budget",
+        "3BR fits the requested 2-3",
+        "in Downtown Miami (a requested area)",
+        "Condo matches the requested type",
+        "bonus: gym"
+      ],
+      "watch_outs": [],
+      "key_features": [
+        "Gym",
+        "Rooftop",
+        "Concierge",
+        "Gated Community",
+        "Bay View"
+      ]
+    },
+    {
+      "listing_id": "MLS-100277",
+      "mls_number": "A15140967",
+      "address": "7267 Biscayne Boulevard #725, Brickell",
+      "price": 648000.0,
+      "price_display": "$648K",
+      "beds_baths_sqft": "3BR / 2.0BA / 1427 sqft",
+      "property_type": "Condo",
+      "status": "Active",
+      "match_score": 0.96,
+      "why_it_matches": [
+        "$648,000 is within budget",
+        "3BR fits the requested 2-3",
+        "in Brickell (a requested area)",
+        "Condo matches the requested type",
+        "bonus: gym"
+      ],
+      "watch_outs": [],
+      "key_features": [
+        "Concierge",
+        "Bay View",
+        "Gym",
+        "Stainless Steel Appliances"
+      ]
+    },
+    {
+      "listing_id": "MLS-100273",
+      "mls_number": "A74819756",
+      "address": "9796 Alhambra Circle, Downtown Miami",
+      "price": 539000.0,
+      "price_display": "$539K",
+      "beds_baths_sqft": "2BR / 2.5BA / 1042 sqft",
+      "property_type": "Condo",
+      "status": "Active",
+      "match_score": 0.92,
+      "why_it_matches": [
+        "$539,000 is within budget",
+        "2BR fits the requested 2-3",
+        "in Downtown Miami (a requested area)",
+        "Condo matches the requested type"
+      ],
+      "watch_outs": [],
+      "key_features": [
+        "Walk-in Closet",
+        "Boat Dock",
+        "Granite Countertops",
+        "Wine Cellar",
+        "Central AC",
+        "Doorman",
+        "Waterfront"
+      ]
+    }
+  ],
+  "clarifying_questions": [],
+  "before_you_reach_out": [
+    "Buyer wants city/skyline view (MLS only records ocean/bay view); our MLS data can't confirm this \u2014 check during follow-up."
+  ],
+  "suggested_next_action": "Reach out within 24 hours with the top 2-3 matches, leading with 4759 Hibiscus Drive (Downtown Miami, $594K). Confirm budget and any open preferences, and offer to set up tours.",
+  "flags": [
+    {
+      "level": "caution",
+      "category": "data_gap",
+      "message": "Buyer asked for city/skyline view (MLS only records ocean/bay view) \u2014 verify manually."
+    }
+  ],
+  "confidence": 0.95,
+  "generated_by": "rule-based (offline, no API key)"
+}
