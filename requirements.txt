@@ -1,0 +1,9 @@
+# Core engine (data quality, safety, matching, briefs, CLI, tests) uses the
+# Python standard library ONLY — it runs with no third-party installs and no API key.
+#
+# The LLM layer is OPTIONAL. Install one of the SDKs below and set the matching
+# API key to enable LLM-quality extraction + summary prose (see README "Enabling
+# the LLM"). Without it, the agent runs fully on its deterministic path.
+
+anthropic>=0.39 ; extra == "llm"   # set ANTHROPIC_API_KEY (recommended)
+openai>=1.40    ; extra == "llm"   # set OPENAI_API_KEY (alternative)
