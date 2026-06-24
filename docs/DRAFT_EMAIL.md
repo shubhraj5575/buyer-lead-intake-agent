@@ -1,14 +1,13 @@
 # Draft submission email
 
-> Reply to the recruiter's original case-study email so it stays on the same thread.
-> Fill the two placeholders (recruiter name, GitHub URL) before sending. The Loom link
-> is optional.
+> Reply to the recruiter's original case-study email so it stays on the same thread,
+> then attach `docs/WRITEUP.pdf`. The body below is ready to send as-is — no edits needed.
 
 ---
 
 **Subject:** Re: AgentMira Engineering Case Study — Buyer Lead Intake Agent (Shubhraj Bhartiya)
 
-Hi [Recruiter name],
+Hello,
 
 Thanks again for the opportunity. Here is my submission for the Buyer Lead Intake Agent.
 
@@ -32,11 +31,8 @@ comes up empty, it refuses the prompt-injection / data-exfiltration attempt hidd
 one of the leads, and it's honest when a buyer's request can't be met rather than
 forcing weak matches. The writeup walks through each of these.
 
-[Optional: I also recorded a short (~4 min) walkthrough: [LOOM_URL]]
-
 Happy to walk through any part of it live. Thank you for your time.
 
 Best,
 Shubhraj Bhartiya
 DTU · 2K22/EC/220
-[phone / email]
